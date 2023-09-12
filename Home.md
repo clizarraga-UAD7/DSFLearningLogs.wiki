@@ -8,6 +8,8 @@
 
 ***
 
+### Section 1
+
 **Here** are the Learning Logs from the DSF Fall 2023 Program.
 
 This is a **Weekly Log**, so there is an entry _every week_.
@@ -20,6 +22,10 @@ This is a **Weekly Log**, so there is an entry _every week_.
 1. Item number 2
 
 ***
+
+### Section 2
+
+Own picture 
 
 ![UA Wildcat](https://github.com/clizarraga-UAD7/DSF_Fall2023/blob/main/images/UA_Wildcat.jpeg?raw=true)
 
