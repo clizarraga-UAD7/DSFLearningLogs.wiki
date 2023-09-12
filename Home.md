@@ -19,6 +19,9 @@ This is a **Weekly Log**, so there is an entry _every week_.
 1. Item number 3
 1. Item number 2
 
+***
+
+![UA Wildcat](https://github.com/clizarraga-UAD7/DSF_Fall2023/blob/main/images/UA_Wildcat.jpeg?raw=true)
 
 ***
 
