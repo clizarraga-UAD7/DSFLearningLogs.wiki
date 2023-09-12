@@ -2,7 +2,7 @@
 
 ***
 
-Here are the Learning Logs from the DSF Fall 2023 Program.
+**Here** are the Learning Logs from the DSF Fall 2023 Program.
 
 This is a **Weekly Log**, so there is an entry _every week_.
 
