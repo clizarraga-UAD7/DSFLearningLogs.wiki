@@ -8,18 +8,22 @@
 
 ***
 
-### Section 1
+###  DSF Fellows Wikis
 
-**Here** are the Learning Logs from the DSF Fall 2023 Program.
+Here are the **Learning Logs** from the DSF Fall 2023 Program.
 
 This is a **Weekly Log**, so there is an entry _every week_.
 
-* Item 1
-* Item 2
 
-1. Item number 1
-1. Item number 3
-1. Item number 2
+* [Andrew Klein](https://github.com/andrewjordank/DSF_Fall2023)
+* [Arushi Milind Chalke](https://github.com/chalkeam/DSF_2023_Fall/wiki)
+* [Elizabeth Borden](https://github.com/ElizabethBorden/DSF_Fall2023)
+* [Jennifer Kraszewski](https://github.com/jenniferk1/DSFFall2023/tree/main)
+* [Lateefah Collingwood](https://github.com/LateefahC/DSFFall2023/wiki)
+* [Simona Merlini](https://github.com/merlinis12/DSF_Fall2023/wiki)
+* [Stephanie Mallahan](https://github.com/smallahan/DSF_Fall2023/wiki/)
+
+
 
 ***
 
