@@ -15,10 +15,10 @@ Here are the **Learning Logs** from the DSF Fall 2023 Program.
 This is a **Weekly Log**, so there is an entry _every week_.
 
 
-* [Andrew Klein](https://github.com/andrewjordank/DSF_Fall2023)
+* [Andrew Klein](https://github.com/andrewjordank/DSF_Fall2023/wiki)
 * [Arushi Milind Chalke](https://github.com/chalkeam/DSF_2023_Fall/wiki)
-* [Elizabeth Borden](https://github.com/ElizabethBorden/DSF_Fall2023)
-* [Jennifer Kraszewski](https://github.com/jenniferk1/DSFFall2023/tree/main)
+* [Elizabeth Borden](https://github.com/ElizabethBorden/DSF_Fall2023/wiki)
+* [Jennifer Kraszewski](https://github.com/jenniferk1/DSFFall2023/wiki)
 * [Lateefah Collingwood](https://github.com/LateefahC/DSFFall2023/wiki)
 * [Simona Merlini](https://github.com/merlinis12/DSF_Fall2023/wiki)
 * [Stephanie Mallahan](https://github.com/smallahan/DSF_Fall2023/wiki/)
