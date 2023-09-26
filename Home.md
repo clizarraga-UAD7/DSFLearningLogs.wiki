@@ -1,4 +1,4 @@
-## Welcome to the DSF_Fall2023 wiki!
+## Welcome to the DSF Fall2023 wiki!
 
 ![Running water](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg/800px-Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg)
 
@@ -12,8 +12,7 @@
 
 Here are the **Learning Logs** from the [DSF Fall 2023 Program](https://www.datascience.arizona.edu/education/data-science-fellows).
 
-This is a **Weekly Log**, so there is an entry _every week_.
-
+These are **Weekly Learning Logs**:
 
 * [Andrew Klein](https://github.com/andrewjordank/DSF_Fall2023/wiki)
 * [Arushi Milind Chalke](https://github.com/chalkeam/DSF_2023_Fall/wiki)
@@ -28,6 +27,7 @@ This is a **Weekly Log**, so there is an entry _every week_.
 
 ### General learning resources
 
+* [FOSS Fall 2023 Schedule](https://foss.cyverse.org/schedule/)
 * [Data Science related resources](https://github.com/ua-data7/LearningResources/wiki)
 * [Data Science trainings resources](https://workshops-uad7.github.io/)
 
