@@ -24,15 +24,24 @@ This is a **Weekly Log**, so there is an entry _every week_.
 * [Stephanie Mallahan](https://github.com/smallahan/DSF_Fall2023/wiki/)
 
 
-
 ***
 
-### Section 2
+### General learning resources
 
-Own picture 
+* [Data Science related resources](https://github.com/ua-data7/LearningResources/wiki)
+* [Data Science trainings resources](https://workshops-uad7.github.io/)
+
+
 
 ![UA Wildcat](https://github.com/clizarraga-UAD7/DSF_Fall2023/blob/main/images/UA_Wildcat.jpeg?raw=true)
 
 ***
 
-Updated 09/12/2023
+Updated 09/26/2023
+
+
+Carlos Lizárraga <br>
+
+University of Arizona [Data Lab](https://github.com/clizarraga-UAD7/DataScienceLab/wiki), Data Science Institute, 2023.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
