@@ -31,7 +31,13 @@ These are **Weekly Learning Logs**:
 * [Data Science related resources](https://github.com/ua-data7/LearningResources/wiki)
 * [Data Science trainings resources](https://workshops-uad7.github.io/)
 
+***
 
+### DSF supplemental activities
+
+* So, what is CyVerse about?. [CyVerse self-guided course.](https://cyverse-learning-materials.github.io/cyverse_mooc/)
+
+***
 
 ![UA Wildcat](https://github.com/clizarraga-UAD7/DSF_Fall2023/blob/main/images/UA_Wildcat.jpeg?raw=true)
 
