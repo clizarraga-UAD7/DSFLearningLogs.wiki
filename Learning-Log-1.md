@@ -29,5 +29,5 @@ Write anything that you think would be important for YOU later on.
 
 ****
 
-DSF Fall 2023
-Last update: 09/12/2023
+DSF Spring 2024
+Last update: 01/23/2024
