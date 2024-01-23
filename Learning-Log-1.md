@@ -9,11 +9,11 @@ The **rose/bud/thorn learning model** is a simple but powerful tool for reflecti
 Here is how the **rose/bud/thorn** learning model works:
 
 
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
+- **Identify roses**. What went well? What did you enjoy? What were you proud of?
+- **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
+- **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
 
-****
+***
 
 ### Rose:
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
@@ -24,7 +24,7 @@ Something that you are looking forward to digging into deeper. This could also i
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
 
-### Additional thought
+### Additional thoughts
 Write anything that you think would be important for YOU later on.
 
 ****
