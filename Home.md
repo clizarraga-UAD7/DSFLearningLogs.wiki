@@ -7,7 +7,7 @@
 ***
 
 * [Coco Victoria](https://github.com/cocotirambulo/DSF_SP2024/wiki)
-* [Mary](https://github.com/maryahern09/DSF-24/wiki)
+* [Mary](https://github.com/maryahern09/DSF-24/wiki/Home-Page)
 * [Brandon](https://github.com/nbbarba/DSFS2024/wiki)
 * [Katie](https://github.com/katieherder/DSF2024/wiki)
 * [Sarah](https://github.com/syates71/DSF_2024/wiki)
