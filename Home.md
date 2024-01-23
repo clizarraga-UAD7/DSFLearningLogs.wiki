@@ -4,7 +4,8 @@
 
 (Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breil-Brigels,_Lag_da_Breil-_Flem._23-09-2022._(d.j.b)_04.jpg) )
 
-``` ![Text](URL Address) <- Adding image ```
+***
+
 * [Coco Victoria](https://github.com/cocotirambulo/DSF_SP2024/wiki)
 * [Mary](https://github.com/cocotirambulo/DSF_SP2024/wiki)
 * [Brandon](https://github.com/nbbarba/DSFS2024/wiki)
